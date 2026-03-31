@@ -1,1 +1,1 @@
-Welcome to the gig-songbook wiki!
+Welcome To GigSongbook - The Easy Songbook for Gigging Musicians
